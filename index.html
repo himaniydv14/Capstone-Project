@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Delicious Food Delivered to You</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Foodie</a>
+            <nav aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#restaurants">Restaurants</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#app-download">App</a></li>
+                </ul>
+            </nav>
+            <div class="nav-buttons">
+                <a href="#login" class="btn btn-outline">Login</a>
+                <a href="#signup" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <h1>Delicious food,<br>delivered to you</h1>
+                    <p>Order from your favorite restaurants and get your meal delivered fast, fresh, and hot. Discover the best food in your city with Foodie!</p>
+                    <a href="#restaurants" class="btn btn-primary btn-large">Order Now</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://i.pinimg.com/736x/7d/e9/18/7de918d39268d4944f6e476307c3a8d0.jpg" alt="Assortment of delicious restaurant dishes on a table">
+                </div>
+            </div>
+
+            <div class="container search-wrapper">
+                <form class="search-bar" action="#" method="get">
+                    <div class="input-group">
+                        <label for="location" class="sr-only">Enter your location</label>
+                        <input type="text" id="location" name="location" placeholder="Enter your location" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="category-select" class="sr-only">Select Food Category</label>
+                        <select id="category-select" name="category">
+                            <option value="all">All Categories</option>
+                            <option value="pizza">Pizza</option>
+                            <option value="burgers">Burgers</option>
+                            <option value="sushi">Sushi</option>
+                            <option value="indian">Indian</option>
+                            <option value="chinese">Chinese</option>
+                            <option value="desserts">Desserts</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary search-btn">Search</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="categories" class="section">
+            <div class="container">
+                <h2 class="section-title">Browse by Category</h2>
+                <div class="category-grid">
+                    <article class="category-card">
+                        <span class="category-icon" role="img" aria-label="Pizza">🍕</span>
+                        <h3>Pizza</h3>
+                    </article>
+                    <article class="category-card">
+                        <span class="category-icon" role="img" aria-label="Burger">🍔</span>
+                        <h3>Burgers</h3>
+                    </article>
+                    <article class="category-card">
+                        <span class="category-icon" role="img" aria-label="Sushi">🍣</span>
+                        <h3>Sushi</h3>
+                    </article>
+                    <article class="category-card">
+                        <span class="category-icon" role="img" aria-label="Indian Curry">🍛</span>
+                        <h3>Indian</h3>
+                    </article>
+                    <article class="category-card">
+                        <span class="category-icon" role="img" aria-label="Chinese Noodles">🥡</span>
+                        <h3>Chinese</h3>
+                    </article>
+                    <article class="category-card">
+                        <span class="category-icon" role="img" aria-label="Dessert Cupcake">🧁</span>
+                        <h3>Desserts</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="restaurants" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Restaurants</h2>
+                <div class="restaurant-grid">
+                    <article class="restaurant-card">
+                        <img src="https://i.pinimg.com/736x/a0/cc/9f/a0cc9f272ebdb16edc3ce7c4adabfb28.jpg" alt="Freshly baked pepperoni pizza at Pizza Palace">
+                        <div class="card-body">
+                            <h3>Pizza Palace</h3>
+                            <p class="cuisine">Pizza, Italian</p>
+                            <span class="rating">★ 4.8</span>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card">
+                        <img src="https://i.pinimg.com/736x/b0/26/c2/b026c24ca17443864fc197de6e4d6450.jpg" alt="Juicy double cheeseburger at Burger Hub">
+                        <div class="card-body">
+                            <h3>Burger Hub</h3>
+                            <p class="cuisine">Burgers, Fast Food</p>
+                            <span class="rating">★ 4.6</span>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card">
+                        <img src="https://i.pinimg.com/736x/66/7e/49/667e49e99e6ab1c98fdfabcdd2b14cf1.jpg" alt="Assorted salmon and tuna sushi rolls at Sushi World">
+                        <div class="card-body">
+                            <h3>Sushi World</h3>
+                            <p class="cuisine">Sushi, Japanese</p>
+                            <span class="rating">★ 4.7</span>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card">
+                        <img src="https://i.pinimg.com/736x/20/d7/a6/20d7a63ead7d5c78339a8c6d1eb2e54d.jpg" alt="Traditional Indian curry and naan at Spice Route">
+                        <div class="card-body">
+                            <h3>Spice Route</h3>
+                            <p class="cuisine">Indian, Curry</p>
+                            <span class="rating">★ 4.5</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="offers" class="section">
+            <div class="container">
+                <h2 class="section-title">Promo Offers</h2>
+                <div class="offers-grid">
+                    <article class="offer-card">
+                        <span class="offer-icon" role="img" aria-label="Discount tag">🎉</span>
+                        <p><strong>Get 30% OFF</strong> on your first order!</p>
+                    </article>
+                    <article class="offer-card">
+                        <span class="offer-icon" role="img" aria-label="Delivery scooter">🛵</span>
+                        <p><strong>Free delivery</strong> on orders above 1000</p>
+                    </article>
+                    <article class="offer-card">
+                        <span class="offer-icon" role="img" aria-label="Burger deal">🍔</span>
+                        <p><strong>Buy 1 Get 1 Free</strong> on Burgers every Friday</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="section">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                         <img src="https://i.pinimg.com/736x/9f/9a/fc/9f9afc431a3eb9b89690cf5d0f1b9ce9.jpg" alt="Portrait of customer Aman." class="avatar">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p class="review">"Foodie makes ordering food so easy and quick! The delivery is always on time and the food is hot. And the tase is amazing"</p>
+                        <h3 class="customer-name">Aman</h3>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <img src="https://i.pinimg.com/736x/23/60/a2/2360a22f79ddbc8516d1ef5989194f95.jpg" alt="Portrait of customer Nonihal." class="avatar">
+                         <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p class="review">"Foodie makes things easy! and the service is excelent"</p>
+                        <h3 class="customer-name">Rahul</h3>
+                    </article>
+                    <article class="testimonial-card">
+                        <img src="https://i.pinimg.com/736x/e0/11/2a/e0112a6536ca0d85e540e109d465f58b.jpg" alt="Portrait of customer Ridhi." class="avatar">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p class="review">"foodie is the best as the service is excellent and the food is delicious!"</p>
+                        <h3 class="customer-name">Ridhi.</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+
